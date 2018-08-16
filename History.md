@@ -10,6 +10,6 @@
 ## Próximos passos
  * Exibir repositórios do usuário
  * Controlar repositórios com operações primitivas
- * dicionar cobertura de testes
+ * Adicionar cobertura de testes
  * Modularizar os CSS
  * Reforçar a Wiki
